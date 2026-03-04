@@ -1,0 +1,34 @@
+{
+    "account_id": "ACC102",
+    "company_name": "Volt Electrical",
+    "office_address": "Unknown",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start_time": "9:00 AM",
+        "end_time": "6:00 PM",
+        "timezone": "PST"
+    },
+    "services_supported": [
+        "commercial wiring"
+    ],
+    "emergency_definition": [
+        "urgent calls",
+        "power outages",
+        "sparking hazards",
+        "total power loss"
+    ],
+    "emergency_routing_rules": "on-call number",
+    "non_emergency_routing_rules": "Collect details for next business day",
+    "call_transfer_rules": {
+        "protocol": "Standard transfer protocol",
+        "timeout_seconds": 60,
+        "fallback": "Apologize and email dispatch"
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "Follow Standard Emergency Flow",
+    "office_hours_flow_summary": "Follow Standard Office Hours Flow",
+    "questions_or_unknowns": [
+        "Office address not provided."
+    ],
+    "notes": []
+}

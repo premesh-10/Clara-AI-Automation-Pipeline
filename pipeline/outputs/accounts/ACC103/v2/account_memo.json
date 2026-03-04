@@ -1,0 +1,33 @@
+{
+    "account_id": "ACC103",
+    "company_name": "CoolBreeze HVAC",
+    "office_address": "Unknown",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start_time": "8:00 AM",
+        "end_time": "4:00 PM",
+        "timezone": "CST"
+    },
+    "services_supported": [
+        "AC",
+        "AC and heating maintenance"
+    ],
+    "emergency_definition": [
+        "AC down in commercial freezer",
+        "no heat below freezing"
+    ],
+    "emergency_routing_rules": "phone tree",
+    "non_emergency_routing_rules": "Non-emergencies wait till next day",
+    "call_transfer_rules": {
+        "protocol": "Standard transfer protocol",
+        "timeout_seconds": 60,
+        "fallback": "Apologize and email dispatch"
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "Follow Standard Emergency Flow",
+    "office_hours_flow_summary": "Follow Standard Office Hours Flow",
+    "questions_or_unknowns": [
+        "Office address not provided."
+    ],
+    "notes": []
+}

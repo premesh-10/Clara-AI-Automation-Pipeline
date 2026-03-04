@@ -1,0 +1,13 @@
+Hi, onboarding call here for Apex.
+
+Let's lock in details.
+
+Hours are 8:00 AM to 5:00 PM EST.
+
+Emergencies are ONLY 'sprinkler leaks' and 'fire alarms triggered'.
+
+Anything else like inspections is non-emergency.
+
+If a transfer to our on-call tech fails after 60 seconds, apologize and email dispatch.
+
+Oh, and NEVER create sprinkler jobs in ServiceTrade.

@@ -1,0 +1,11 @@
+UrbanHeat HVAC onboarding call.
+
+Timezone is PST.
+
+Business hours confirmed 9:00 AM to 6:00 PM PST.
+
+Emergencies include total heating failure below freezing and AC outage in medical facilities.
+
+Emergency calls go through the automated phone tree.
+
+Non-emergencies should be booked for next day.

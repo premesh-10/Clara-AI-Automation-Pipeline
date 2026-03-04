@@ -1,0 +1,11 @@
+CoolBreeze HVAC onboarding.
+
+Timezone is CST.
+
+Hours 8:00 AM to 4:00 PM CST.
+
+Emergencies: 'AC down in commercial freezer' or 'no heat below freezing'.
+
+Route to phone tree.
+
+Non-emergencies wait till next day.

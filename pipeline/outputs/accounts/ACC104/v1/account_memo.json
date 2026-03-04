@@ -1,0 +1,29 @@
+{
+    "account_id": "ACC104",
+    "company_name": "SecureAlarm",
+    "office_address": "Unknown",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start_time": "8 AM",
+        "end_time": "5 PM",
+        "timezone": "Unknown"
+    },
+    "services_supported": [],
+    "emergency_definition": [],
+    "emergency_routing_rules": "Unknown",
+    "non_emergency_routing_rules": "Collect details for next business day",
+    "call_transfer_rules": {
+        "protocol": "Standard transfer protocol",
+        "timeout_seconds": 60,
+        "fallback": "Apologize and email dispatch"
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "Follow Standard Emergency Flow",
+    "office_hours_flow_summary": "Follow Standard Office Hours Flow",
+    "questions_or_unknowns": [
+        "Office address not provided.",
+        "Timezone not explicitly stated.",
+        "Emergency definitions are vague."
+    ],
+    "notes": []
+}

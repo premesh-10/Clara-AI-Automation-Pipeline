@@ -1,0 +1,11 @@
+Hi, this is demo call with Apex Fire Protection.
+
+We handle fire extinguishers and sprinkler testing.
+
+We're open 8am to 5pm usually.
+
+After hours, we want to route emergency calls to our on-call tech, but we're not exactly sure what counts as an emergency.
+
+Just general fire system stuff...
+
+Oh, and we use ServiceTrade but want to integrate calls.

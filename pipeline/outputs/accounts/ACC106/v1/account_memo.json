@@ -1,0 +1,34 @@
+{
+    "account_id": "ACC106",
+    "company_name": "NorthStar Plumbing",
+    "office_address": "Unknown",
+    "business_hours": {
+        "days": "Monday Through Friday",
+        "start_time": "7 AM",
+        "end_time": "3 PM",
+        "timezone": "Unknown"
+    },
+    "services_supported": [
+        "residential plumbing",
+        "drain cleaning"
+    ],
+    "emergency_definition": [
+        "pipe bursts to be",
+        "pipe burst"
+    ],
+    "emergency_routing_rules": "on-call technician",
+    "non_emergency_routing_rules": "Collect details for next business day",
+    "call_transfer_rules": {
+        "protocol": "Standard transfer protocol",
+        "timeout_seconds": 60,
+        "fallback": "Apologize and email dispatch"
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "Follow Standard Emergency Flow",
+    "office_hours_flow_summary": "Follow Standard Office Hours Flow",
+    "questions_or_unknowns": [
+        "Office address not provided.",
+        "Timezone not explicitly stated."
+    ],
+    "notes": []
+}
